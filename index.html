@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PathWise | Career Guidance & Counselling</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon"><i class="fas fa-compass"></i></span>
+        <span class="logo-text">Path<span class="accent">Wise</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#counsellors">Counsellors</a></li>
+        <li><a href="#schools">For Schools</a></li>
+        <li><a href="#booking">Book Session</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#booking" class="nav-btn">Book Now</a>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tag"><i class="fas fa-star"></i> Trusted Career Guidance Platform</p>
+      <h1>Discover Your Path.<br/><span class="accent">Shape Your Future.</span></h1>
+      <p class="hero-sub">Expert career counselling for individuals and schools. We help students, graduates, and professionals find clarity, confidence, and direction in their careers.</p>
+      <div class="hero-btns">
+        <a href="#booking" class="btn-primary">Book a Session <i class="fas fa-arrow-right"></i></a>
+        <a href="#services" class="btn-outline">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><h3>5,000+</h3><p>Lives Guided</p></div>
+        <div class="stat"><h3>200+</h3><p>Schools Served</p></div>
+        <div class="stat"><h3>50+</h3><p>Expert Counsellors</p></div>
+        <div class="stat"><h3>98%</h3><p>Satisfaction Rate</p></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=700&q=80" alt="Career Counsellor" />
+      <div class="hero-card">
+        <i class="fas fa-check-circle"></i>
+        <div><strong>Session Booked!</strong><span>Your counsellor is ready</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700&q=80" alt="Team meeting" />
+        <div class="about-badge"><span>Est. 2015</span><br/>Trusted Guidance</div>
+      </div>
+      <div class="about-text">
+        <p class="section-tag">Who We Are</p>
+        <h2>We Help People Find The Right Career Path</h2>
+        <p>PathWise is a professional career guidance and counselling platform dedicated to empowering individuals at every stage of their career journey — from students choosing subjects to professionals seeking a change.</p>
+        <p>We also partner with schools and institutions to deliver structured career development programmes that prepare students for the world of work.</p>
+        <div class="about-features">
+          <div class="feature"><i class="fas fa-check-circle"></i> Certified Career Counsellors</div>
+          <div class="feature"><i class="fas fa-check-circle"></i> Personalised Guidance Plans</div>
+          <div class="feature"><i class="fas fa-check-circle"></i> School Partnership Programmes</div>
+          <div class="feature"><i class="fas fa-check-circle"></i> Online & In-Person Sessions</div>
+          <div class="feature"><i class="fas fa-check-circle"></i> CV & Interview Coaching</div>
+          <div class="feature"><i class="fas fa-check-circle"></i> University Application Support</div>
+        </div>
+        <a href="#booking" class="btn-primary">Start Your Journey</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container column">
+      <p class="section-tag center">What We Offer</p>
+      <h2 class="center">Our Career Guidance Services</h2>
+      <p class="section-sub center">Whether you're a student, a job seeker, or a professional — we have a service tailored for you.</p>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon" style="background: linear-gradient(135deg,#1a3c5e,#2a6496)"><i class="fas fa-user-graduate"></i></div>
+          <h3>Student Career Counselling</h3>
+          <p>Helping students from JHS to university choose the right subjects, courses, and career paths aligned with their strengths and interests.</p>
+          <a href="#booking" class="service-link">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background: linear-gradient(135deg,#2d6a4f,#52b788)"><i class="fas fa-briefcase"></i></div>
+          <h3>Professional Career Coaching</h3>
+          <p>For working professionals looking to advance, switch careers, or overcome workplace challenges with expert one-on-one coaching.</p>
+          <a href="#booking" class="service-link">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background: linear-gradient(135deg,#7b2d8b,#c77dff)"><i class="fas fa-file-alt"></i></div>
+          <h3>CV & Cover Letter Writing</h3>
+          <p>Professional CV writing, cover letter crafting, and LinkedIn profile optimisation to help you stand out to employers.</p>
+          <a href="#booking" class="service-link">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background: linear-gradient(135deg,#c9a84c,#e8c96a)"><i class="fas fa-comments"></i></div>
+          <h3>Interview Preparation</h3>
+          <p>Mock interviews, feedback sessions, and confidence-building techniques to help you ace any job or university interview.</p>
+          <a href="#booking" class="service-link">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background: linear-gradient(135deg,#c0392b,#e74c3c)"><i class="fas fa-university"></i></div>
+          <h3>University Application Support</h3>
+          <p>Guidance on choosing universities, writing personal statements, and navigating the entire application process locally and abroad.</p>
+          <a href="#booking" class="service-link">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background: linear-gradient(135deg,#1a3c5e,#4a90d9)"><i class="fas fa-brain"></i></div>
+          <h3>Psychometric & Aptitude Testing</h3>
+          <p>Scientifically validated assessments to identify your personality type, strengths, and ideal career matches.</p>
+          <a href="#booking" class="service-link">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNSELLORS -->
+  <section class="counsellors" id="counsellors">
+    <div class="container column">
+      <p class="section-tag center">Our Team</p>
+      <h2 class="center">Meet Our Expert Counsellors</h2>
+      <p class="section-sub center">Certified, experienced, and passionate about helping you succeed.</p>
+      <div class="counsellors-grid">
+
+        <div class="counsellor-card">
+          <div class="c-photo">
+            <img src="../dr. mary deku.jpeg" alt="Dr. Mary Deku" />
+          </div>
+          <div class="c-body">
+            <h3>Dr. Mary Deku</h3>
+            <p class="c-role">Senior Career Counsellor</p>
+            <p class="c-bio">PhD in Educational Psychology. 12 years guiding students and professionals across Africa and Europe.</p>
+            <div class="c-tags">
+              <span>Students</span><span>University</span><span>Psychology</span>
+            </div>
+            <a href="#booking" class="btn-card">Book with Dr. Mary</a>
+          </div>
+        </div>
+
+        <div class="counsellor-card">
+          <div class="c-photo">
+            <img src="https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=400&q=80" alt="Mr. Kofi Asante" />
+          </div>
+          <div class="c-body">
+            <h3>Mr. Kofi Asante</h3>
+            <p class="c-role">Professional Career Coach</p>
+            <p class="c-bio">MBA, Certified Career Coach. Specialises in executive coaching, career transitions, and leadership development.</p>
+            <div class="c-tags">
+              <span>Professionals</span><span>Leadership</span><span>Coaching</span>
+            </div>
+            <a href="#booking" class="btn-card">Book with Kofi</a>
+          </div>
+        </div>
+
+        <div class="counsellor-card">
+          <div class="c-photo">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80" alt="Ms. Efua Mensah" />
+          </div>
+          <div class="c-body">
+            <h3>Ms. Efua Mensah</h3>
+            <p class="c-role">School Outreach Specialist</p>
+            <p class="c-bio">BSc Psychology, MEd. Dedicated to delivering career programmes in schools and empowering young learners.</p>
+            <div class="c-tags">
+              <span>Schools</span><span>Youth</span><span>Outreach</span>
+            </div>
+            <a href="#booking" class="btn-card">Book with Efua</a>
+          </div>
+        </div>
+
+        <div class="counsellor-card">
+          <div class="c-photo">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Mr. James Owusu" />
+          </div>
+          <div class="c-body">
+            <h3>Mr. James Owusu</h3>
+            <p class="c-role">CV & Interview Coach</p>
+            <p class="c-bio">Former HR Director with 10+ years. Expert in CV writing, interview prep, and job search strategy.</p>
+            <div class="c-tags">
+              <span>CV Writing</span><span>Interviews</span><span>HR</span>
+            </div>
+            <a href="#booking" class="btn-card">Book with James</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHOOLS -->
+  <section class="schools" id="schools">
+    <div class="container">
+      <div class="schools-text">
+        <p class="section-tag">For Schools & Institutions</p>
+        <h2>Bringing Career Guidance To Your School</h2>
+        <p>We partner with primary schools, secondary schools, colleges, and universities to deliver structured, impactful career development programmes. Our school services are designed to equip students with the knowledge and tools they need to make informed decisions about their futures.</p>
+        <div class="school-services">
+          <div class="ss-item"><i class="fas fa-chalkboard-teacher"></i><div><strong>Career Talks & Workshops</strong><p>Engaging sessions delivered by industry professionals and certified counsellors.</p></div></div>
+          <div class="ss-item"><i class="fas fa-clipboard-list"></i><div><strong>Career Fairs & Expos</strong><p>We organise and co-host career fairs that connect students with employers and institutions.</p></div></div>
+          <div class="ss-item"><i class="fas fa-chart-bar"></i><div><strong>Aptitude & Interest Assessments</strong><p>School-wide psychometric testing to help students discover their strengths.</p></div></div>
+          <div class="ss-item"><i class="fas fa-hands-helping"></i><div><strong>Teacher Training</strong><p>We train teachers and guidance counsellors to deliver ongoing career support in school.</p></div></div>
+          <div class="ss-item"><i class="fas fa-calendar-check"></i><div><strong>Termly Career Programmes</strong><p>Structured termly programmes tailored to each school's curriculum and student needs.</p></div></div>
+          <div class="ss-item"><i class="fas fa-globe"></i><div><strong>Study Abroad Guidance</strong><p>Helping students and parents navigate international education opportunities.</p></div></div>
+        </div>
+        <a href="#school-booking" class="btn-primary">Request School Visit <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="schools-img">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700&q=80" alt="School career session" />
+        <div class="schools-badge"><i class="fas fa-school"></i><span>200+ Schools<br/>Partnered</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+    <div class="container column">
+      <p class="section-tag center">Get Started</p>
+      <h2 class="center">Book a Counselling Session</h2>
+      <p class="section-sub center">Fill in the form below and one of our counsellors will confirm your session within 24 hours.</p>
+      <div class="booking-wrap">
+        <div class="booking-info">
+          <h3>Session Options</h3>
+          <div class="session-type active-session" onclick="selectSession(this,'online')">
+            <i class="fas fa-video"></i>
+            <div><strong>Online Session</strong><p>Via Zoom or Google Meet. Flexible scheduling.</p></div>
+            <span class="price-tag">$40</span>
+          </div>
+          <div class="session-type" onclick="selectSession(this,'in-person')">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><strong>In-Person Session</strong><p>Visit our office. Face-to-face guidance.</p></div>
+            <span class="price-tag">$60</span>
+          </div>
+          <div class="session-type" onclick="selectSession(this,'school')">
+            <i class="fas fa-school"></i>
+            <div><strong>School Visit</strong><p>We come to your school. Group or individual.</p></div>
+            <span class="price-tag">Custom</span>
+          </div>
+          <div class="booking-note">
+            <i class="fas fa-info-circle"></i>
+            <p>All sessions are 60 minutes. You'll receive a confirmation email with meeting details after booking.</p>
+          </div>
+        </div>
+        <form class="booking-form" onsubmit="submitBooking(event)" id="school-booking">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address *</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+233 000 000 000" />
+            </div>
+            <div class="form-group">
+              <label>Country</label>
+              <select id="countrySelect">
+                <option value="">Select your country</option>
+                <option>Ghana</option><option>Nigeria</option><option>Kenya</option>
+                <option>South Africa</option><option>United Kingdom</option>
+                <option>United States</option><option>Canada</option>
+                <option>Germany</option><option>France</option><option>Australia</option>
+                <option>India</option><option>China</option><option>Brazil</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Session Type *</label>
+              <select id="sessionTypeSelect" required>
+                <option value="">Choose session type</option>
+                <option>Online Session – $40</option>
+                <option>In-Person Session – $60</option>
+                <option>School Visit – Custom Quote</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Preferred Counsellor</label>
+              <select>
+                <option value="">No preference</option>
+                <option>Dr. Mary Deku</option>
+                <option>Mr. Kofi Asante</option>
+                <option>Ms. Efua Mensah</option>
+                <option>Mr. James Owusu</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date *</label>
+              <input type="date" required />
+            </div>
+            <div class="form-group">
+              <label>Preferred Time</label>
+              <select>
+                <option>9:00 AM</option><option>10:00 AM</option>
+                <option>11:00 AM</option><option>12:00 PM</option>
+                <option>2:00 PM</option><option>3:00 PM</option>
+                <option>4:00 PM</option><option>5:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>What are you hoping to achieve from this session?</label>
+            <textarea rows="4" placeholder="Tell us about your career goals, challenges, or what you'd like guidance on..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Confirm Booking <i class="fas fa-calendar-check"></i></button>
+          <p class="form-success" id="bookingSuccess"><i class="fas fa-check-circle"></i> Booking received! We'll confirm your session within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container column">
+      <p class="section-tag center">Success Stories</p>
+      <h2 class="center">What Our Clients Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"PathWise completely changed my perspective. I was confused about my career after university, but after just two sessions I had a clear plan. I landed my dream job 3 months later."</p>
+          <div class="client"><div class="avatar">SA</div><div><strong>Sandra Agyei</strong><span>Graduate, Ghana</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"We invited PathWise to our school for a career week and the students were absolutely inspired. The counsellors were engaging, knowledgeable, and relatable. Highly recommended."</p>
+          <div class="client"><div class="avatar">PK</div><div><strong>Principal Kwame</strong><span>Headteacher, Accra</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"The CV and interview coaching was worth every penny. I went from getting no callbacks to receiving 3 job offers in one month. PathWise is the real deal."</p>
+          <div class="client"><div class="avatar">EB</div><div><strong>Emmanuel Boateng</strong><span>IT Professional, UK</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-info">
+        <p class="section-tag">Contact Us</p>
+        <h2>We'd Love To Hear From You</h2>
+        <p>Have a question or want to learn more? Reach out and our team will respond within 24 hours.</p>
+        <div class="contact-details">
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>PathWise Centre, Education Avenue, Accra, Ghana</span></div>
+          <div class="contact-item"><i class="fas fa-phone"></i><span>+233 055 221 3154</span></div>
+          <div class="contact-item"><i class="fas fa-envelope"></i><span>info@pathwise.com</span></div>
+          <div class="contact-item"><i class="fas fa-clock"></i><span>Mon – Fri: 8:00 AM – 6:00 PM</span></div>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <form onsubmit="submitContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>General Enquiry</option>
+              <option>Book a Session</option>
+              <option>School Partnership</option>
+              <option>Pricing & Packages</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p class="form-success" id="contactSuccess"><i class="fas fa-check-circle"></i> Message sent! We'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-icon"><i class="fas fa-compass"></i></span><span class="logo-text">Path<span class="accent">Wise</span></span></div>
+        <p>Empowering individuals and schools with expert career guidance. Your future starts here.</p>
+        <div class="social-links" style="margin-top:16px">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#counsellors">Our Counsellors</a></li>
+          <li><a href="#schools">For Schools</a></li>
+          <li><a href="#booking">Book a Session</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Student Counselling</a></li>
+          <li><a href="#">Career Coaching</a></li>
+          <li><a href="#">CV Writing</a></li>
+          <li><a href="#">Interview Prep</a></li>
+          <li><a href="#">University Guidance</a></li>
+          <li><a href="#">School Programmes</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get free career tips, resources, and updates delivered to your inbox.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email address" />
+          <button><i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PathWise Career Guidance. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
